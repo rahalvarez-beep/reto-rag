@@ -1,0 +1,11 @@
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+chromadb
+sentence-transformers
+pdfplumber
+openai
+pytesseract
+pdf2image
+pillow
