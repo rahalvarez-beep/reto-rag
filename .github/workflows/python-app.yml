@@ -37,7 +37,7 @@ jobs:
 
       - name: Ejecutar script RAG
         run: |
-          python reto_RAG.py
+          python reto_rag.py
 
       - name: Guardar resultados (opcional)
         if: always()
